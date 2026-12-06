@@ -15,7 +15,7 @@ https://okamicoder.github.io/DailyCrypto/
 - Seven-day sparkline charts
 - Manual refresh and automatic updates
 - Responsive dark interface with blue accents
-
+ 
 ## Built With
 
 - HTML
