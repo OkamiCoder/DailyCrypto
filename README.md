@@ -4,7 +4,7 @@
    <img src="./assets/banner.png" alt="project banner" width="100%">
 </p>
  
-Asleek, responsive cryptocurrency dashboard for tracking popular coins, their current USD prices, and recent market trends.
+A sleek, responsive cryptocurrency dashboard for tracking popular coins, their current USD prices, and recent market trends.
 
 https://okamicoder.github.io/DailyCrypto/
 
